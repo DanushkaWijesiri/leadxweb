@@ -1,0 +1,48 @@
+from pathlib import Path
+
+html_content = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naturwave Wellness | LeadX (Pvt.) Ltd.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            royal: '#001E96',
+            cyanbrand: '#00D8F6',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 30, 150, 0.1);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+  <!-- Fixed Glassmorphism Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-lg sm:text-xl font-extrabold tracking-tight text-royal flex items-center gap-2">
+        <span>LeadX</span>
+        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-cyan-100 text-royal">(Pvt.) Ltd.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="index.html" class="hover:text-royal transition">Home</a>
+        <a href="about.html" class="hover:text-royal transition">About Us</a>
+        <a href="naturwave.html" class="text-royal underline decoration-cyanbrand decoration-2 underline-offset-4">Naturwave</a>
+        <a
